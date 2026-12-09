@@ -14,7 +14,7 @@ import java.util.Scanner;
 public class Servidor {
 
     static String[][] banco = {
-      {"Dragon Ball", "É um anime", "Tem 7 esferas", "O protagonista é Goku"},
+      {"Elefante", "É um animal terrestre", "Tem tromba", "É o maior mamífero terrestre"},
       {"Brasil", "É um país", "Fica na América do Sul", "Tem a floresta Amazônica"},
       {"Violão", "É um objeto", "Produz som", "Tem 6 cordas"}
     };
